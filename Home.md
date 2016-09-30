@@ -10,6 +10,7 @@ En la actualidad, el proyecto consta de cuatro clases:
 * **DecimalCollection**, maneja una colección de valores decimales de tipo double.
 * **Fraction**, maneja fracciones matemáticas.
 
+
 #Features - Funcionalidades
 A continuación se detallan cada una de las funcionalidades que se deben implementar.
 
@@ -17,14 +18,17 @@ A continuación se detallan cada una de las funcionalidades que se deben impleme
 ###Feature\#01 - Modificar coordenadas
 Añadir un nuevo método que permita modificar las coordenadas.
 
+
 ##Clase User
 ###Feature\#02 - Unir nombre y apellido
 Añadir un nuevo método que contenga una variable la cual almacene el valor de "name" y "familyName" concatenados.
 Ejemplo: name = "Tamara", familyName = "Jimenez", fullName = "Tamara Jimenez".
 
+
 ##Clase DecimalCollection
 ###Feature\#03 - Unir nombre y apellido
 Añadir un nuevo método que cuente el número de elementos que contiene la colección.
+
 
 ##Clase Fraction
 ###Feature\#04 - Comprobar si dos fracciones son equivalentes
