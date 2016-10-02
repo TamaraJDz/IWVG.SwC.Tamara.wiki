@@ -26,8 +26,8 @@ Ejemplo: name = "Tamara", familyName = "Jimenez", fullName = "Tamara Jimenez".
 
 
 ##Clase DecimalCollection
-###Feature\#03 - Sumar el contenido de la colección.
-Añadir un nuevo método que sume el contenido de la colección.
+###Feature\#03 - Obtener la media.
+Añadir un nuevo método que calcule el valor medio de los elementos de la colección.
 
 
 ##Clase Fraction
