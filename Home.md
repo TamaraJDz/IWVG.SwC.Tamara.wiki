@@ -26,8 +26,8 @@ Ejemplo: name = "Tamara", familyName = "Jimenez", fullName = "Tamara Jimenez".
 
 
 ##Clase DecimalCollection
-###Feature\#03 - Unir nombre y apellido
-Añadir un nuevo método que cuente el número de elementos que contiene la colección.
+###Feature\#03 - Sumar el contenido de la colección.
+Añadir un nuevo método que sume el contenido de la colección.
 
 
 ##Clase Fraction
